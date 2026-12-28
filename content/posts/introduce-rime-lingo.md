@@ -1,6 +1,8 @@
 ---
 title: "给 Mac 输入法加上边打字边翻译：灵译输入法 RimeLingo"
 date: 2026-11-23T00:00:00+08:00
+cover: /images/2026/11/rime-lingo-cover.webp
+description: 给 Mac 的中文输入法加上边打字边翻译：照常打中文，译文出现在光标旁边，按一下快捷键就上屏。翻译首选在本机跑的 Hy-MT3。
 categories:
   - works
 tags:
