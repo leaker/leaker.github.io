@@ -1,5 +1,6 @@
 ---
 title: 关于本人
+description: 关于 leaker：喜好、擅长的东西、做过的游戏和工具，以及联系邮箱。
 hidden: true
 url: /about/index.html
 date: 2015-08-04T16:56:47+08:00

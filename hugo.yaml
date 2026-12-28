@@ -1,10 +1,15 @@
 baseURL: https://www.leelib.com/
 locale: zh-CN
 title: 逃避虽然可耻但有用
-theme: fika
+theme: lamplit
+defaultContentLanguage: zh-cn
 metaDataFormat: yaml
 # paginatePath: page # ERROR deprecated: site config key paginatePath was deprecated in Hugo v0.128.0 and subsequently removed. Use pagination.path instead.
-uglyURLs: true
+# 按栏目开启，不能写成 true：那样首页的地址会变成 /index.html，和 / 重复
+uglyURLs:
+  posts: true
+  categories: true
+  tags: true
 hasCJKLanguage: true
 
 pagination:
@@ -12,8 +17,6 @@ pagination:
 
 permalinks:
   posts: /:year/:month/:day/:contentbasename # WARN  deprecated: the ":filename" permalink token was deprecated in Hugo 0.144.0 and will be removed in a future release. Use ":contentbasename" instead.
-  /: /index.html
-
 
 outputFormats:
   RSS:
@@ -21,12 +24,21 @@ outputFormats:
     baseName: atom
 
 params:
+  # 首页大字，一项一行
+  headline: [少壮不努力, 一生在内地]
+  # 其他页面显示在网站标题下面
   subtitle: 少壮不努力，一生在内地
+  intro: 写代码、折腾 Linux 和 Windows 时踩过的坑，还有自己做的工具，都记在这里。
+  tower_note:
+    - 一层是一年，一盏灯是一篇文章。
+    - 黑着的那几层，是我偷懒的年份。
+  description: leaker 的个人博客，写编程、Linux 和 Windows 上遇到的问题和解决办法，也介绍自己做的软件。
   contact:
     email: admin@leelib.com
   author:
     name: leaker
-  logo: /img/logo.webp
+    url: /about/index.html
+  logo: /img/panda.svg
   # cn_icp_id:  # China Website Internet Content Provider ID. If site not deploy in china, delete this line
 
 menu:
