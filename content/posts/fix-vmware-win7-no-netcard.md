@@ -1,6 +1,6 @@
 ---
 categories:
-- summarys
+- summaries
 date: 2012-10-21 10:27:59+08:00
 id: 332
 tags: []

@@ -7,7 +7,7 @@ tags:
   - windows
 id: 830
 categories:
-  - summarys
+  - summaries
 date: 2014-12-25T16:10:02+08:00
 ---
 

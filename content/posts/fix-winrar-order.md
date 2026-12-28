@@ -7,7 +7,7 @@ tags:
   - winrar
 id: 565
 categories:
-  - summarys
+  - summaries
 date: 2013-10-30T00:24:38+08:00
 ---
 

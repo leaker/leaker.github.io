@@ -5,7 +5,7 @@ tags:
   - VS2013
   - Windows10
 categories:
-  - summarys
+  - summaries
 ---
 # 需求
 我有时需要在命令行里对某个VS项目目录进行编译或部署等操作，总是需要以下步骤：

@@ -6,7 +6,7 @@ tags:
     - scoop
     - vscode
 categories:
-    - summarys
+    - summaries
 ---
 目前在 Windows 安装软件特别喜欢使用 [Scoop](https://scoop.sh/) 进行管理
 

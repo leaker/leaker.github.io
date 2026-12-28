@@ -5,7 +5,7 @@ tags:
   - Win7
 id: 128
 categories:
-  - summarys
+  - summaries
 date: 2012-04-07T06:39:59+08:00
 ---
 

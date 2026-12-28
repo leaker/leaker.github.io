@@ -4,7 +4,7 @@ tags:
   - regex
 id: 319
 categories:
-  - summarys
+  - summaries
 date: 2012-06-03T16:00:24+08:00
 ---
 

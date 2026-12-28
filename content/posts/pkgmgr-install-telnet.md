@@ -1,6 +1,6 @@
 ---
 categories:
-- summarys
+- summaries
 date: 2016-05-09 11:04:44+08:00
 tags: []
 title: 使用pkgmgr安装telnet客户端

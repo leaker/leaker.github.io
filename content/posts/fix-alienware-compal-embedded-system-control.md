@@ -1,6 +1,6 @@
 ---
 categories:
-- summarys
+- summaries
 date: 2014-03-30 05:05:56+08:00
 id: 594
 tags: []
