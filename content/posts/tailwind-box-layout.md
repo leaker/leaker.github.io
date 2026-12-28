@@ -45,4 +45,4 @@ tags:
 
 # 预览
 
-![](/images/2022/10/box-layout.webp)
+![布局预览：Header 在顶部，Footer 在底部，中间的 Content 占满剩余高度](/images/2022/10/box-layout.webp)
